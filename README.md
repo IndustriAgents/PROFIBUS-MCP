@@ -1,5 +1,7 @@
 # PROFIBUS MCP Server
 
+[Quick start](#quick-start) · [Install](#install) · [Protocol directory](https://github.com/IndustriAgents/IndustriConnect#projects-overview) · [Security](SECURITY.md)
+
 [![CI](https://github.com/IndustriAgents/PROFIBUS-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/IndustriAgents/PROFIBUS-MCP/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-compatible-purple)](https://modelcontextprotocol.io)
@@ -213,3 +215,7 @@ for the supported backend scope and agent workflow.
 
 The optional pyprofibus worker is GPL-2.0-or-later; the MCP host remains MIT.
 See [component licensing and deployment](docs/pyprofibus-backend.md).
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
