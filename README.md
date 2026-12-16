@@ -1,10 +1,3 @@
-> **0.3.0 package and tool migration:** Install `industriagents-profibus-mcp`
-> from npm (requires uv) or PyPI; the command remains `profibus-mcp`.
-> The advertised catalog now contains **7 tools**. Older tool names in
-> the examples below remain compatibility calls. See the
-> [architecture and canonical tool guide](docs/architecture.md)
-> and [release guide](docs/release.md).
-
 # PROFIBUS MCP Server
 
 [![CI](https://github.com/IndustriAgents/PROFIBUS-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/IndustriAgents/PROFIBUS-MCP/actions/workflows/ci.yml)
@@ -112,6 +105,13 @@ Inside IndustriConnect this repository is mounted as the `PROFIBUS-Project/`
 submodule, so the same tree appears there under that name.
 
 ## Install
+
+> **0.3.0 package and tool migration:** Install `industriagents-profibus-mcp`
+> from npm (requires uv) or PyPI; the command remains `profibus-mcp`.
+> The advertised catalog now contains **7 tools**. Older tool names in
+> the examples below remain compatibility calls. See the
+> [architecture and canonical tool guide](docs/architecture.md)
+> and [release guide](docs/release.md).
 
 Requirements: Python 3.11+ and [`uv`](https://docs.astral.sh/uv/). No PROFIBUS
 hardware is needed.
