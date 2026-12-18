@@ -108,8 +108,9 @@ submodule, so the same tree appears there under that name.
 
 ## Install
 
-> **0.3.0 package and tool migration:** Install `industriagents-profibus-mcp`
-> from npm (requires uv) or PyPI; the command remains `profibus-mcp`.
+> **0.3.0 package and tool migration:** Install `profibus-mcp-server`
+> from npm (requires uv) or PyPI (0.3.0 was published as
+> `industriagents-profibus-mcp`); the command remains `profibus-mcp`.
 > The advertised catalog now contains **7 tools**. Older tool names in
 > the examples below remain compatibility calls. See the
 > [architecture and canonical tool guide](docs/architecture.md)
