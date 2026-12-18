@@ -1,5 +1,5 @@
 [project]
-name = "industriagents-profibus-mcp"
+name = "profibus-mcp-server"
 version = "0.3.0"
 description = "Model Context Protocol server for PROFIBUS DP: configured pyprofibus DP master, GSD parser and mock backend."
 readme = "README.md"
@@ -18,8 +18,14 @@ dependencies = [
     "pyserial>=3.5",
 ]
 
+[project.urls]
+Homepage = "https://github.com/IndustriAgents/PROFIBUS-MCP"
+Repository = "https://github.com/IndustriAgents/PROFIBUS-MCP"
+Issues = "https://github.com/IndustriAgents/PROFIBUS-MCP/issues"
+
 [project.scripts]
 profibus-mcp = "profibus_mcp.cli:main"
+profibus-mcp-server = "profibus_mcp.cli:main"
 
 [dependency-groups]
 dev = [

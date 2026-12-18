@@ -189,7 +189,7 @@ async def test_every_tool_end_to_end_with_writes_disabled(mock_port: int, tmp_pa
 
     async with mcp_session(env, tmp_path) as (session, init):
         assert init.serverInfo.name == "PROFIBUS MCP Server"
-        assert init.serverInfo.version == version("industriagents-profibus-mcp")
+        assert init.serverInfo.version == version("profibus-mcp-server")
         tools = (await session.list_tools()).tools
         assert {tool.name for tool in tools} == TOOLS
         assert all(tool.description for tool in tools)
@@ -469,7 +469,7 @@ def test_stdout_carries_only_json_rpc(mock_port: int, tmp_path: Path, slave_map:
                 },
             }
         )
-        assert response(1)["result"]["serverInfo"]["version"] == version("industriagents-profibus-mcp")
+        assert response(1)["result"]["serverInfo"]["version"] == version("profibus-mcp-server")
         send({"jsonrpc": "2.0", "method": "notifications/initialized"})
         send({"jsonrpc": "2.0", "id": 2, "method": "tools/list"})
         assert {tool["name"] for tool in response(2)["result"]["tools"]} == TOOLS

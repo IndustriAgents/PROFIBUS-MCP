@@ -98,7 +98,7 @@ def test_server_reports_its_own_version():
     server = ProfibusMCPServer(ProfibusConfig())
     options = server.mcp._mcp_server.create_initialization_options()
     assert options.server_name == "PROFIBUS MCP Server"
-    assert options.server_version == version("industriagents-profibus-mcp")
+    assert options.server_version == version("profibus-mcp-server")
     assert options.server_version != version("mcp")
 
 
@@ -313,7 +313,7 @@ async def test_ping_reports_backend_and_version():
     async with connect(ProfibusConfig(backend="mock")) as session:
         ping = await call(session, "ping")
     assert ping["success"] is True
-    assert ping["data"]["version"] == version("industriagents-profibus-mcp")
+    assert ping["data"]["version"] == version("profibus-mcp-server")
     assert ping["data"]["slave_map_error"] is None
     assert ping["data"]["backend"] == "mock" and ping["meta"]["backend"] == "mock"
     assert ping["data"]["writes_enabled"] is False
